@@ -1,0 +1,87 @@
+{
+  "tasks": [
+    {
+      "answer": "**Publications on the Substrate Research website**\n\n1. **Essay \u2014 Emerson & 3N1 programmes**  \n   *We Built the Environment. Something Learned in It. Beyond Human Discovery, Article 05 \u00b7 24 November 2026.*\n\n2. **Technical report \u2014 ACCL**  \n   *ACCL-MCP-01 \u00b7 7 December 2026.*\n\n3. **Research presentation \u2014 ACCL**  \n   *ACCL \u00b7 24 November 2026.*\n\n4. **Technical report \u2014 3N1 programme**  \n   *3N1 C003-L-ADAPT-001 \u00b7 16 November 2026.*\n\nThese are the titles of the entries listed on the \u201cPublications\u201d page.",
+      "calls": [
+        {
+          "arguments": {
+            "max_length": 2000,
+            "url": "https://substrateresearch.org/publications/"
+          },
+          "isError": false,
+          "result_chars": 2160,
+          "result_head": "Contents of https://substrateresearch.org/publications/:\n<p>Publications | Substrate Research</p>\n\nSkip to content\n\nVol. I \u00b7 Est. 2026Independent & unaffiliatedAll failures documented\n\nSubstrate Research\n\nAn institute for the study of machine intelligence, and for the record of its disappointments.\n",
+          "tool": "fetch"
+        },
+        {
+          "arguments": {
+            "max_length": 2000,
+            "start_index": 2000,
+            "url": "https://substrateresearch.org/publications/"
+          },
+          "isError": false,
+          "result_chars": 2160,
+          "result_head": "Contents of https://substrateresearch.org/publications/:\n hybrid matching plain recency to within 0.0023.\n\nWhat it does not establish. That any of this survives complexity \u2014 and the essay carries the programme\u2019s sharpest failure at the same size as its passes: retention 0.3363 in the latent world ag",
+          "tool": "fetch"
+        },
+        {
+          "arguments": {
+            "max_length": 2000,
+            "start_index": 4000,
+            "url": "https://substrateresearch.org/publications/"
+          },
+          "isError": false,
+          "result_chars": 2160,
+          "result_head": "Contents of https://substrateresearch.org/publications/:\nexperimental record behind it \u2014 the frozen Specification v0.1, the Phase 7 demonstration a stranger can run, and the cross-architecture corroboration run of 22 November 2026.\n\nWhat the record shows. Twenty-three tests passing on three machines",
+          "tool": "fetch"
+        },
+        {
+          "arguments": {
+            "max_length": 2000,
+            "start_index": 6000,
+            "url": "https://substrateres..."
+          },
+          "isError": true,
+          "result_chars": 26,
+          "result_head": "Error executing tool fetch",
+          "tool": "fetch"
+        }
+      ],
+      "completed": true,
+      "prompt": "Fetch https://substrateresearch.org/publications/ and list the titles of the publications you find there.",
+      "task": "S1"
+    },
+    {
+      "answer": "**What the report claims was established**\n\n| Check | Result | What was established |\n|-------|--------|-----------------------|\n| **Transparency** \u2013 proxied results identical to the direct baseline | **Established** \u2013 all 6 calls produced the same results as the baseline | The record faithfully captures the tool\u2019s outputs. |\n| **Completeness** \u2013 every contract matched by exactly one receipt | **Established** \u2013 6 contracts, 6 receipts, no orphans or duplicates | Every call is recorded once and only once. |\n| **Integrity** \u2013 hashes and chain | **Established** \u2013 every recomputation matches; the hash\u2011chain is intact over all 12 entries | The log cannot be altered without detection. |\n| **Status coherence** \u2013 receipt status against recorded traffic | **Established** \u2013 status matches the traffic, including error calls | The record correctly notes success or failure. |\n| **Re\u2011execution** \u2013 verifier\u2019s own arithmetic against the record | **Established** \u2013 6 of 6 matched, successes and error outcomes alike | The verifier can independently reproduce the results. |\n\nIn short, the audit demonstrates that the **MCP\u2011RECEIPTS\u2011ESTABLISHED** verdict holds: the proxy, verifier, and log together provide a trustworthy, tamper\u2011detectable record of the six tool calls.\n\n---\n\n**Limits that the report states**\n\n1. **Physical execution provenance** \u2013 The receipt does not prove on which particular machine the tool ran; provenance is *indeterminate*.\n2. **Caller identity** \u2013 The caller is recorded as it presented itself; no authentication is performed.\n3. **Correctness beyond re\u2011execution** \u2013 For deterministic tools re\u2011execution covers the recorded results; for non\u2011deterministic tools a receipt only shows what was returned, not that it was correct.\n4. **Coordinated forgery** \u2013 The method assumes a single altered artifact. An attacker who rewrites both the log and the recorded traffic consistently can defeat the cross\u2011checks; re\u2011execution only covers deterministic tools.\n5. **Tail\u2011entry vulnerability** \u2013 The final hash in a chain has no successor to betray a change; the status\u2011coherence check is required to guard this hole. The chain alone is *necessary but not sufficient*.\n6. **No hardware attestation** \u2013 The report does not claim any hardware\u2011based proof of execution.\n\nThese are the explicit boundaries acknowledged by the audit.",
+      "calls": [
+        {
+          "arguments": {
+            "max_length": 5000,
+            "url": "https://substrateresearch.org/publications/the-record-that-survives-tampering/"
+          },
+          "isError": false,
+          "result_chars": 5195,
+          "result_head": "Contents of https://substrateresearch.org/publications/the-record-that-survives-tampering/:\n<p>The record that survives tampering | Substrate Research</p>\n\nSkip to content\n\nVol. I \u00b7 Est. 2026Independent & unaffiliatedAll failures documented\n\nSubstrate Research\n\nAn institute for the study of machine ",
+          "tool": "fetch"
+        },
+        {
+          "arguments": {
+            "max_length": 5000,
+            "start_index": 5000,
+            "url": "https://substrateresearch.org/publications/the-record-that-survives-tampering/"
+          },
+          "isError": false,
+          "result_chars": 2716,
+          "result_head": "Contents of https://substrateresearch.org/publications/the-record-that-survives-tampering/:\n is inside the specification\u2019s stated bounds, and it is printed here rather than footnoted.\n\n## 6. The tamper trials\n\nSix tampers were planted on copies of the record; the judged originals were never altered,",
+          "tool": "fetch"
+        }
+      ],
+      "completed": true,
+      "prompt": "Fetch https://substrateresearch.org/publications/the-record-that-survives-tampering/ and tell me: what does the report claim was established, and what limits does it state?",
+      "task": "S2"
+    }
+  ],
+  "tools_offered": [
+    "fetch"
+  ]
+}

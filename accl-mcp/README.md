@@ -82,3 +82,18 @@ additionally need a local OpenAI-compatible model endpoint
 exact setup, including the declared environment (fixed git
 identity, seeded files, pinned commit dates) that step 3's
 state-equality bar depends on.
+
+## Coda — the rig reads its own record (2026-12-08)
+
+The same evening, the rig was pointed at the Institute's own
+site: GPT-OSS drove `mcp-server-fetch` through the proxy
+against substrateresearch.org, listing the publications
+archive and reading the step-1 demonstration report back.
+Six calls, six contracts, six receipts; one malformed URL
+the model produced was receipted as an error like any other
+call. The frozen verifier over the captured log and traffic:
+PASS, zero failures. The model's publications list was
+partial — it saw the top of the index page — which is the
+doctrine demonstrating itself: the receipts establish what
+was fetched and returned, not that the answer was complete.
+Harness and evidence in `04-site-capture/`.

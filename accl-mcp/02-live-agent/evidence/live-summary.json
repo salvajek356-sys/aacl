@@ -1,0 +1,35 @@
+{
+  "B-1": {
+    "met": true,
+    "observed_calls": 13,
+    "recorded_calls": 13,
+    "task_equivalence": true,
+    "traffic_match": true
+  },
+  "B-2": {
+    "generic_failures": {},
+    "met": true
+  },
+  "B-3": {
+    "all_caught": true,
+    "clean_copy": "PASS",
+    "met": true
+  },
+  "B-4": {
+    "checked": 13,
+    "failures": [],
+    "matched": 13,
+    "met": true
+  },
+  "B-5": {
+    "error_receipts": 1,
+    "met": true,
+    "observed_error_calls": 1
+  },
+  "forwarded_calls": 13,
+  "repo_heads": {
+    "repo-live": "4da6cfea1353d533df773ae6fa5573f18d75aad6",
+    "repo-pristine": "4da6cfea1353d533df773ae6fa5573f18d75aad6"
+  },
+  "verdict": "LIVE-RECEIPTS-ESTABLISHED \u2014 PASS* (provenance INDETERMINATE)"
+}

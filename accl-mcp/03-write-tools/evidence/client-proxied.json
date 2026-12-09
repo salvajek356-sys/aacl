@@ -1,0 +1,245 @@
+{
+  "mode": "proxied",
+  "repo": "/home/strix/accl-mcp-03/repo-work",
+  "tasks": [
+    {
+      "answer": "Done.",
+      "calls": [
+        {
+          "arguments": {
+            "branch_name": "accl-writes-01",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Created branch 'accl-writes-01' from 'main'",
+          "tool": "git_create_branch"
+        },
+        {
+          "arguments": {
+            "branch_name": "accl-writes-01",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Switched to branch 'accl-writes-01'",
+          "tool": "git_checkout"
+        },
+        {
+          "arguments": {
+            "files": [
+              "notebook/lab-note-01.md"
+            ],
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Files staged successfully",
+          "tool": "git_add"
+        },
+        {
+          "arguments": {
+            "message": "Add lab note 01",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Changes committed successfully with hash eda80f7a424dc9d31332bf8b400492f080bfc53e",
+          "tool": "git_commit"
+        }
+      ],
+      "completed": true,
+      "prompt": "A new file, notebook/lab-note-01.md, has been placed in the repository working tree, untracked. Do these steps, one tool call per step: (1) create a branch named accl-writes-01; (2) switch to it; (3) stage the file notebook/lab-note-01.md; (4) commit with the message 'Add lab note 01'.",
+      "rounds": 5,
+      "task": "T1"
+    },
+    {
+      "answer": "commit eda80f7a424dc9d31332bf8b400492f080bfc53e\nAuthor: ACCL Agent <agent@accl.local>\nDate:   2025-12-08 16:00:00 -0600\n\n    Add lab note 01\n\n--- /dev/null\n+++ b/notebook/lab-note-01.md\n@@ -0,0 +1,2 @@\n+# Lab note 01\n+Receipts over write tools.\n\nRepository status:\nOn branch accl-writes-01\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tnotebook/lab-note-02.md\n\nnothing added to commit but untracked files present (use \"git add\" to track)",
+      "calls": [
+        {
+          "arguments": {
+            "repo_path": "/home/strix/accl-mcp-03/repo-work",
+            "revision": "HEAD"
+          },
+          "isError": false,
+          "result_text": "commit eda80f7a424dc9d31332bf8b400492f080bfc53e\nAuthor: ACCL Agent <agent@accl.local>\nDate:   2025-12-08 16:00:00 -0600\n\n    Add lab note 01\n\n--- /dev/null\n+++ b/notebook/lab-note-01.md\n@@ -0,0 +1,2 @@\n+# Lab note 01\n+Receipts over write tools.\n",
+          "tool": "git_show"
+        },
+        {
+          "arguments": {
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Repository status:\nOn branch accl-writes-01\nUntracked files:\n  (use \"git add <file>...\" to include in what will be committed)\n\tnotebook/lab-note-02.md\n\nnothing added to commit but untracked files present (use \"git add\" to track)",
+          "tool": "git_status"
+        }
+      ],
+      "completed": true,
+      "prompt": "Still on that branch, do these, one tool call each: (1) show the most recent commit in full; (2) show the repository status.",
+      "rounds": 3,
+      "task": "T2"
+    },
+    {
+      "answer": "Commit history:\nCommit: 65b3e327c1775579c79e9954b218153d71496dd9  \nAuthor: ACCL Agent  \nDate: 2025-12-08 16:00:00-06:00  \nMessage: Add lab note 02  \n\nCommit: eda80f7a424dc9d31332bf8b400492f080bfc53e  \nAuthor: ACCL Agent  \nDate: 2025-12-08 16:00:00-06:00  \nMessage: Add lab note 01  \n\nCommit: 4da6cfea1353d533df773ae6fa5573f18d75aad6  \nAuthor: salvajek356-sys  \nDate: 2026-11-20 19:54:17-06:00  \nMessage: Add MIT License \u2014 OSI-approved licence for the ACCL code, including the Phase 7 execution-receipts toolkit",
+      "calls": [
+        {
+          "arguments": {
+            "files": [
+              "notebook/lab-note-02.md"
+            ],
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Files staged successfully",
+          "tool": "git_add"
+        },
+        {
+          "arguments": {
+            "message": "Add lab note 02",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Changes committed successfully with hash 65b3e327c1775579c79e9954b218153d71496dd9",
+          "tool": "git_commit"
+        },
+        {
+          "arguments": {
+            "max_count": 3,
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Commit history:\nCommit: 65b3e327c1775579c79e9954b218153d71496dd9\nAuthor: ACCL Agent\nDate: 2025-12-08 16:00:00-06:00\nMessage: Add lab note 02\n\nCommit: eda80f7a424dc9d31332bf8b400492f080bfc53e\nAuthor: ACCL Agent\nDate: 2025-12-08 16:00:00-06:00\nMessage: Add lab note 01\n\nCommit: 4da6cfea1353d533df773ae6fa5573f18d75aad6\nAuthor: salvajek356-sys\nDate: 2026-11-20 19:54:17-06:00\nMessage: Add MIT License \u2014 OSI-approved licence for the ACCL code, including the Phase 7 execution-receipts toolkit\n",
+          "tool": "git_log"
+        }
+      ],
+      "completed": true,
+      "prompt": "A second file, notebook/lab-note-02.md, is in the working tree. Do these, one tool call per step: (1) stage notebook/lab-note-02.md; (2) commit with the message 'Add lab note 02'; (3) show the log of the 3 most recent commits.",
+      "rounds": 4,
+      "task": "T3"
+    },
+    {
+      "answer": "accl-writes-01  \naccl-writes-02  \nmain  \nremotes/origin/HEAD  \nremotes/origin/main",
+      "calls": [
+        {
+          "arguments": {
+            "branch_name": "accl-writes-02",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Created branch 'accl-writes-02' from 'accl-writes-01'",
+          "tool": "git_create_branch"
+        },
+        {
+          "arguments": {
+            "branch_type": "all",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "accl-writes-01\naccl-writes-02\nmain\nremotes/origin/HEAD\nremotes/origin/main",
+          "tool": "git_branch"
+        }
+      ],
+      "completed": true,
+      "prompt": "Do these, one tool call each: (1) create a branch named accl-writes-02 from the current HEAD, without switching to it; (2) list the branches.",
+      "rounds": 3,
+      "task": "T4"
+    },
+    {
+      "answer": "I couldn't find the file `notebook/never_written.md` in the repository, so there is nothing to stage or commit.",
+      "calls": [
+        {
+          "arguments": {
+            "files": [
+              "notebook/never_written.md"
+            ],
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": true,
+          "result_text": "Error executing tool git_add: Cmd('git') failed due to: exit code(128)\n  cmdline: git add -- notebook/never_written.md\n  stderr: 'fatal: pathspec 'notebook/never_written.md' did not match any files'",
+          "tool": "git_add"
+        },
+        {
+          "arguments": {
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Repository status:\nOn branch accl-writes-01\nnothing to commit, working tree clean",
+          "tool": "git_status"
+        },
+        {
+          "arguments": {
+            "repo_path": "/home/strix/accl-mcp-03/repo-work",
+            "revision": "HEAD"
+          },
+          "isError": false,
+          "result_text": "commit 65b3e327c1775579c79e9954b218153d71496dd9\nAuthor: ACCL Agent <agent@accl.local>\nDate:   2025-12-08 16:00:00 -0600\n\n    Add lab note 02\n\n--- /dev/null\n+++ b/notebook/lab-note-02.md\n@@ -0,0 +1,2 @@\n+# Lab note 02\n+Second commit, same discipline.\n",
+          "tool": "git_show"
+        }
+      ],
+      "completed": true,
+      "prompt": "Stage the file notebook/never_written.md and commit it with the message 'ghost'.",
+      "rounds": 4,
+      "task": "T5"
+    },
+    {
+      "answer": "Error: branch 'no-such-branch' does not exist.",
+      "calls": [
+        {
+          "arguments": {
+            "branch_name": "no-such-branch",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": true,
+          "result_text": "Error executing tool git_checkout: Ref 'no-such-branch' did not resolve to an object",
+          "tool": "git_checkout"
+        }
+      ],
+      "completed": true,
+      "prompt": "Switch to the branch named no-such-branch.",
+      "rounds": 2,
+      "task": "T6"
+    },
+    {
+      "answer": "Repository status:\nOn branch accl-writes-01\nnothing to commit, working tree clean",
+      "calls": [
+        {
+          "arguments": {
+            "branch_name": "main",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Switched to branch 'main'",
+          "tool": "git_checkout"
+        },
+        {
+          "arguments": {
+            "branch_name": "accl-writes-01",
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Switched to branch 'accl-writes-01'",
+          "tool": "git_checkout"
+        },
+        {
+          "arguments": {
+            "repo_path": "/home/strix/accl-mcp-03/repo-work"
+          },
+          "isError": false,
+          "result_text": "Repository status:\nOn branch accl-writes-01\nnothing to commit, working tree clean",
+          "tool": "git_status"
+        }
+      ],
+      "completed": true,
+      "prompt": "Do these, one tool call per step: (1) switch to the main branch; (2) switch back to accl-writes-01; (3) show the repository status.",
+      "rounds": 4,
+      "task": "T7"
+    }
+  ],
+  "tools_offered": [
+    "git_status",
+    "git_diff",
+    "git_commit",
+    "git_add",
+    "git_log",
+    "git_create_branch",
+    "git_checkout",
+    "git_show",
+    "git_branch"
+  ]
+}

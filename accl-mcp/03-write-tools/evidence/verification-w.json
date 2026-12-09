@@ -1,0 +1,175 @@
+{
+  "final_state": {
+    "equal": true,
+    "verify": {
+      "branch": "accl-writes-01",
+      "head": "65b3e327c1775579c79e9954b218153d71496dd9",
+      "refs": "65b3e327c1775579c79e9954b218153d71496dd9 refs/heads/accl-writes-01\n65b3e327c1775579c79e9954b218153d71496dd9 refs/heads/accl-writes-02\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/heads/main\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/remotes/origin/HEAD\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/remotes/origin/main",
+      "status": ""
+    },
+    "work": {
+      "branch": "accl-writes-01",
+      "head": "65b3e327c1775579c79e9954b218153d71496dd9",
+      "refs": "65b3e327c1775579c79e9954b218153d71496dd9 refs/heads/accl-writes-01\n65b3e327c1775579c79e9954b218153d71496dd9 refs/heads/accl-writes-02\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/heads/main\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/remotes/origin/HEAD\n4da6cfea1353d533df773ae6fa5573f18d75aad6 refs/remotes/origin/main",
+      "status": ""
+    }
+  },
+  "generic_checks": {
+    "checks_run": [
+      "args_hash_C2",
+      "chain_integrity",
+      "completeness_C1",
+      "ordering",
+      "reexecution_B4",
+      "result_hash_C2",
+      "status_coherence"
+    ],
+    "failures": {},
+    "notes": {
+      "contracts": 18,
+      "forwarded_calls": 18,
+      "receipts": 18,
+      "reexec_checked": 0,
+      "reexec_matched": 0
+    },
+    "overall": "PASS"
+  },
+  "notes": {
+    "milestone_reexecution_B4": "inapplicable here (0 int_arith calls); B-4W for this run is reexecution_live + final_state",
+    "normalisation": "repository path string replaced by <REPO> on both sides before digesting"
+  },
+  "overall": "PASS",
+  "reexecution_live": {
+    "checked": 18,
+    "failures": [],
+    "matched": 18,
+    "per_call": [
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 2,
+        "tool": "git_create_branch"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 3,
+        "tool": "git_checkout"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 4,
+        "tool": "git_add"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 5,
+        "tool": "git_commit"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 6,
+        "tool": "git_show"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 7,
+        "tool": "git_status"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 8,
+        "tool": "git_add"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 9,
+        "tool": "git_commit"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 10,
+        "tool": "git_log"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 11,
+        "tool": "git_create_branch"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 12,
+        "tool": "git_branch"
+      },
+      {
+        "match": true,
+        "recorded": "error",
+        "replayed": "error",
+        "rpc_id": 13,
+        "tool": "git_add"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 14,
+        "tool": "git_status"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 15,
+        "tool": "git_show"
+      },
+      {
+        "match": true,
+        "recorded": "error",
+        "replayed": "error",
+        "rpc_id": 16,
+        "tool": "git_checkout"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 17,
+        "tool": "git_checkout"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 18,
+        "tool": "git_checkout"
+      },
+      {
+        "match": true,
+        "recorded": "success",
+        "replayed": "success",
+        "rpc_id": 19,
+        "tool": "git_status"
+      }
+    ]
+  }
+}

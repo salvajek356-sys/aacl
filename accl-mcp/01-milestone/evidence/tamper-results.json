@@ -1,0 +1,125 @@
+{
+  "all_caught": true,
+  "clean_copy_overall": "PASS",
+  "tampers": {
+    "i-altered-result": {
+      "caught": true,
+      "caught_by": [
+        "reexecution_B4",
+        "result_hash_C2"
+      ],
+      "failure_detail": {
+        "reexecution_B4": [
+          "contract-0001: verifier computed ('success', 42), recorded ('success', 43)"
+        ],
+        "result_hash_C2": [
+          "contract-0001: result_sha256 mismatch (receipt 48886bc4e474b8a88b88c9135cd382481bb7f739c52b6af7792e08a0c2c9dd54, recomputed 2c1db44264cc497968c341e893bd1b1c4366797cf95129c5945a2107a420cf25)"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    },
+    "ii-altered-arg-hash": {
+      "caught": true,
+      "caught_by": [
+        "args_hash_C2",
+        "chain_integrity"
+      ],
+      "failure_detail": {
+        "args_hash_C2": [
+          "contract-0001: args_sha256 mismatch (contract ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff, recomputed 9d861767da0c917f8b8ee542a355583d33c452f1ce162c20a912a18ef45d2b14)"
+        ],
+        "chain_integrity": [
+          "entry 1: entry_hash mismatch (stored 0741a778a16f8cb7b2c855042e67e6b174b0301be0e6ababb5d2d5d815dc2688, recomputed 586a3af01c250e74bff6828cb598af4d684eebaee88c93b9da943f66ec5365b1)"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    },
+    "iii-dropped-receipt": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "completeness_C1"
+      ],
+      "failure_detail": {
+        "chain_integrity": [
+          "entry 2: seq is 3",
+          "entry 2: prev_hash does not bind predecessor",
+          "entry 3: seq is 4",
+          "entry 4: seq is 5",
+          "entry 5: seq is 6",
+          "entry 6: seq is 7",
+          "entry 7: seq is 8",
+          "entry 8: seq is 9",
+          "entry 9: seq is 10",
+          "entry 10: seq is 11",
+          "entry 11: seq is 12"
+        ],
+        "completeness_C1": [
+          "5 receipts for 6 forwarded calls",
+          "contract contract-0001 has no receipt (orphan)"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    },
+    "iv-duplicated-receipt": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "completeness_C1"
+      ],
+      "failure_detail": {
+        "chain_integrity": [
+          "entry 3: seq is 2",
+          "entry 3: prev_hash does not bind predecessor",
+          "entry 4: seq is 3",
+          "entry 5: seq is 4",
+          "entry 6: seq is 5",
+          "entry 7: seq is 6",
+          "entry 8: seq is 7",
+          "entry 9: seq is 8",
+          "entry 10: seq is 9",
+          "entry 11: seq is 10",
+          "entry 12: seq is 11",
+          "entry 13: seq is 12"
+        ],
+        "completeness_C1": [
+          "7 receipts for 6 forwarded calls",
+          "contract contract-0001: 2 receipts"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    },
+    "v-swapped-entries": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity"
+      ],
+      "failure_detail": {
+        "chain_integrity": [
+          "entry 1: seq is 2",
+          "entry 1: prev_hash does not bind predecessor",
+          "entry 2: seq is 1",
+          "entry 2: prev_hash does not bind predecessor",
+          "entry 3: prev_hash does not bind predecessor"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    },
+    "vi-altered-status-tail": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "status_coherence"
+      ],
+      "failure_detail": {
+        "chain_integrity": [
+          "entry 12: entry_hash mismatch (stored 47e8a458b01c1b9e0fa8b9450ae4ea035f314ad9afda5ac4a09f0be8571f7d0b, recomputed 6b30b8a7883160568466d8d1f9f6e71e37833aa3f3ed67ad94bcef022f0fb2b2)"
+        ],
+        "status_coherence": [
+          "contract-0006: receipt status 'success' != recorded traffic status 'error'"
+        ]
+      },
+      "verifier_overall": "FAIL"
+    }
+  }
+}

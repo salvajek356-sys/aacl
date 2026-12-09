@@ -1,0 +1,31 @@
+{
+  "B1_results_identical": true,
+  "calls": 6,
+  "error_call_kinds": [
+    {
+      "a": 2147483647,
+      "b": 1,
+      "op": "add"
+    },
+    {
+      "a": 1,
+      "b": 1,
+      "op": "boom"
+    },
+    {
+      "a": "not-an-integer",
+      "b": 1,
+      "op": "add"
+    }
+  ],
+  "error_calls_observed": 3,
+  "verifier_failures": {},
+  "verifier_notes": {
+    "contracts": 6,
+    "forwarded_calls": 6,
+    "receipts": 6,
+    "reexec_checked": 6,
+    "reexec_matched": 6
+  },
+  "verifier_overall": "PASS"
+}

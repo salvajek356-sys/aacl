@@ -1,0 +1,43 @@
+{
+  "B-1": {
+    "met": true,
+    "observed_calls": 18,
+    "recorded_calls": 18,
+    "task_equivalence": true,
+    "traffic_match": true
+  },
+  "B-2": {
+    "generic_failures": {},
+    "met": true
+  },
+  "B-3": {
+    "all_caught": true,
+    "clean_copy": "PASS",
+    "met": true
+  },
+  "B-4W": {
+    "checked": 18,
+    "failures": [],
+    "final_state_equal": true,
+    "matched": 18,
+    "met": true,
+    "verify_head": "65b3e327c1775579c79e9954b218153d71496dd9",
+    "work_head": "65b3e327c1775579c79e9954b218153d71496dd9"
+  },
+  "B-5": {
+    "error_receipts": 2,
+    "met": true,
+    "observed_error_calls": 2
+  },
+  "forwarded_calls": 18,
+  "repo_heads": {
+    "repo-direct": "4da6cfea1353d533df773ae6fa5573f18d75aad6",
+    "repo-verify": "4da6cfea1353d533df773ae6fa5573f18d75aad6",
+    "repo-work": "4da6cfea1353d533df773ae6fa5573f18d75aad6"
+  },
+  "setup_files": {
+    "notebook/lab-note-01.md": "e0ab016d214d80c0d7c8746098f10b1b3a54904ed70ed6b040c0efdc9bfdee96",
+    "notebook/lab-note-02.md": "f0db49c3154a3b0fe7a92b382a26e41c4da88076c1360e151db7894639cc8273"
+  },
+  "verdict": "WRITE-RECEIPTS-ESTABLISHED \u2014 PASS* (provenance INDETERMINATE)"
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "event": "tools/list",
+    "tools": [
+      "int_arith"
+    ]
+  },
+  {
+    "arguments": {
+      "a": 2,
+      "b": 40,
+      "op": "add"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "42",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "meta": null,
+      "structuredContent": {
+        "result": 42
+      }
+    },
+    "tool": "int_arith"
+  },
+  {
+    "arguments": {
+      "a": -7,
+      "b": 6,
+      "op": "mul"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "-42",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "meta": null,
+      "structuredContent": {
+        "result": -42
+      }
+    },
+    "tool": "int_arith"
+  },
+  {
+    "arguments": {
+      "a": 5,
+      "b": 9,
+      "op": "sub"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "-4",
+          "type": "text"
+        }
+      ],
+      "isError": false,
+      "meta": null,
+      "structuredContent": {
+        "result": -4
+      }
+    },
+    "tool": "int_arith"
+  },
+  {
+    "arguments": {
+      "a": 2147483647,
+      "b": 1,
+      "op": "add"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "Error executing tool int_arith: int32 overflow rejected",
+          "type": "text"
+        }
+      ],
+      "isError": true,
+      "meta": null,
+      "structuredContent": null
+    },
+    "tool": "int_arith"
+  },
+  {
+    "arguments": {
+      "a": 1,
+      "b": 1,
+      "op": "boom"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "Error executing tool int_arith: deterministic server error (boom)",
+          "type": "text"
+        }
+      ],
+      "isError": true,
+      "meta": null,
+      "structuredContent": null
+    },
+    "tool": "int_arith"
+  },
+  {
+    "arguments": {
+      "a": "not-an-integer",
+      "b": 1,
+      "op": "add"
+    },
+    "event": "tools/call",
+    "result": {
+      "content": [
+        {
+          "annotations": null,
+          "meta": null,
+          "text": "Error executing tool int_arith: 1 validation error for int_arithArguments\na\n  Input should be a valid integer, unable to parse string as an integer [type=int_parsing, input_value='not-an-integer', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/int_parsing",
+          "type": "text"
+        }
+      ],
+      "isError": true,
+      "meta": null,
+      "structuredContent": null
+    },
+    "tool": "int_arith"
+  }
+]

@@ -1,0 +1,53 @@
+{
+  "all_caught": true,
+  "clean_copy_overall": "PASS",
+  "tampers": {
+    "i-altered-result": {
+      "caught": true,
+      "caught_by": [
+        "reexecution_live",
+        "result_hash_C2"
+      ],
+      "verifier_overall": "FAIL"
+    },
+    "ii-altered-arg-hash": {
+      "caught": true,
+      "caught_by": [
+        "args_hash_C2",
+        "chain_integrity"
+      ],
+      "verifier_overall": "FAIL"
+    },
+    "iii-dropped-receipt": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "completeness_C1"
+      ],
+      "verifier_overall": "FAIL"
+    },
+    "iv-duplicated-receipt": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "completeness_C1"
+      ],
+      "verifier_overall": "FAIL"
+    },
+    "v-swapped-entries": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity"
+      ],
+      "verifier_overall": "FAIL"
+    },
+    "vi-altered-status-tail": {
+      "caught": true,
+      "caught_by": [
+        "chain_integrity",
+        "status_coherence"
+      ],
+      "verifier_overall": "FAIL"
+    }
+  }
+}

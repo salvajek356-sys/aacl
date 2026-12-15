@@ -1,10 +1,10 @@
 # ACCL-MCP-03 — Run Record (2026-12-08)
 
 Spec: `accl-mcp-03-write-tools-spec-frozen-2026-12-08.md`
-(Tony's go 2026-12-08 21:01 CST). Run on the Strix Halo,
-tmux `Muse` window `mcp03`. Code/evidence: Strix
-`~/accl-mcp-03/` (evidence in `evidence-w/`); code copy at
-`~/workspace/accl-mcp-03/` on the VM.
+(authorised 2026-12-08 21:01 CST). Run on the Strix Halo,
+tmux `Muse` window `mcp03`. Code/evidence:
+`accl-mcp/03-write-tools/` in this repository (evidence in
+its `evidence/` folder).
 
 ## Verdict: WRITE-RECEIPTS-ESTABLISHED — PASS\*
 ## (provenance INDETERMINATE)

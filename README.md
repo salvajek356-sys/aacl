@@ -36,7 +36,7 @@ Design sources, in order of authority:
 2. *From Concept to Working Runtime* (ACCL2) — the original roadmap, M0–M10.
 3. The v0.1 architecture proof — the working baseline this repo grows from.
 
-Plan of action: `~/workspace/your_files/accl-plan/accl-plan-of-action.md`
+Plan of action: internal planning document
 (scope: Phases 0–4, decided 2026-11-16; Phase 5 approved 2026-11-17).
 
 ## Status

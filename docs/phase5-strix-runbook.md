@@ -22,7 +22,7 @@ the leak-test pack (GPU run pending)" in the aacl repo — resolve its
 hash on either machine with
 `git rev-list -1 --grep='^Phase 5: GPU backend' main`.
 It reaches this machine from the public GitHub repo
-(salvajek356-sys/aacl) after Tony's separate push approval — if the
+(salvajek356-sys/aacl) after separate push approval — if the
 commit is not on GitHub yet, the session waits for the push.
 
 ## Criteria, stated in advance
@@ -207,7 +207,8 @@ first session. They were subsequently met in full:
    root: 1.538403431311508e-06, 0 disagreements, internal suite
    green).
 
-Environment: isolated venv ~/accl-rocm-compat, torch
+Environment: isolated venv `accl-rocm-compat` in the home
+directory, torch
 2.12.0+rocm7.14.1 from AMD's official multi-arch index
 (torch[device-gfx1151]); the user-site 7.1 install and system ROCm
 untouched. Fixes validated in a copy and committed: ca9c3dd

@@ -1,7 +1,7 @@
 # ACCL-MCP-03 — Receipts Over Write Tools: Spec (FROZEN 2026-12-08)
 
-Tony's go: 2026-12-08 21:01 CST, on Muse's recommendation of
-the write-tools step as the most meaningful next thing.
+Authorised: 2026-12-08 21:01 CST — the write-tools step,
+as the most meaningful next thing.
 ACCL-MCP-02 established receipts over live READ traffic. This
 step stresses the part of the design that has not been
 stressed: calls that change state, where re-execution must

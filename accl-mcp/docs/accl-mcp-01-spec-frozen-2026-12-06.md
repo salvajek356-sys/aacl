@@ -1,12 +1,9 @@
 # ACCL-MCP-01 — Receipts for Agent Tool Calls at the MCP Layer: SPEC
 
-Status: FROZEN — 2026-12-06. Prepared at Tony's direction
-(2026-12-06, LinkedIn chat; decision recorded in MEMORY.md):
-Tony asked for a new project that invents something or
-advances the frontier and chose this option of four.
-Tony froze it as drafted on 2026-12-06 at 20:38 CST in the
-Substrate Research chat ("Freeze ACCL-MCP-01 as drafted",
-options widget + text). Decisions D-1 to D-4 are DECIDED
+Status: FROZEN — 2026-12-06. Commissioned as a new project
+that invents something or advances the frontier; this option
+was chosen of four. Frozen as drafted on 2026-12-06 at
+20:38 CST. Decisions D-1 to D-4 are DECIDED
 as proposed (§9). The draft is preserved unchanged at
 accl-mcp-01-spec-draft-2026-12-06.md. Amendments follow
 the project rule: a correction is a new version, never a
@@ -165,7 +162,7 @@ built under this spec.
   client, one proxy, one server.
 - Not a publication, a product, or a Show HN item. The
   milestone record is the deliverable; anything public is
-  Tony's separate call.
+  a separate decision.
 
 ## 9. Decisions (DECIDED — Tony, 2026-12-06)
 
@@ -192,8 +189,7 @@ built under this spec.
       log format — recorded before any build.
       (accl-mcp-01-preflight-record-2026-12-06.md —
       PREFLIGHT PASS, findings F-1..F-4.)
-- [x] Tony's freeze sign-off recorded in this chat —
-      2026-12-06 20:38 CST, Substrate Research chat.
+- [x] Freeze sign-off recorded — 2026-12-06 20:38 CST.
 - [x] Build authorised by this freeze, preflight first.
 
 — End of Frozen Specification — FROZEN 2026-12-06 —

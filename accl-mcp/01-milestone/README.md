@@ -1,8 +1,8 @@
 # ACCL-MCP-01 — Receipts for Agent Tool Calls at the MCP Layer
 
 v0.1 first milestone (spec §7), built and judged 2026-12-06 under
-Tony's freeze. Frozen spec:
-`~/workspace/goals/agentic-acceleration-compatibility-layer/files/accl-mcp-01-spec-frozen-2026-12-06.md`
+a spec frozen the same day. Frozen spec:
+[`../docs/accl-mcp-01-spec-frozen-2026-12-06.md`](../docs/accl-mcp-01-spec-frozen-2026-12-06.md)
 
 A stdlib-only transparent stdio proxy sits between a stock MCP
 client and a stock MCP server. Before each `tools/call` is
@@ -16,7 +16,7 @@ traffic, and **re-executes** the deterministic tool itself.
 ## Run it end to end
 
 ```bash
-cd ~/workspace/accl-mcp-01
+cd accl-mcp/01-milestone
 python3 -m venv .venv
 .venv/bin/python -m pip install 'mcp<2'   # recorded: mcp 1.30.0
 .venv/bin/python run_milestone.py         # baseline + proxied + verify

@@ -1,8 +1,8 @@
 # ACCL-MCP-01 — §7 Milestone Run Record
 
 Status: RUN COMPLETE — 2026-12-06. Built and judged under
-Tony's freeze of the ACCL-MCP-01 spec (2026-12-06, 20:38 CST,
-Substrate Research chat), in the freeze's order: preflight
+the frozen ACCL-MCP-01 spec (frozen 2026-12-06, 20:38 CST),
+in the freeze's order: preflight
 first (`accl-mcp-01-preflight-record-2026-12-06.md`, PASS
 with findings F-1..F-4), then this build. Frozen spec:
 `accl-mcp-01-spec-frozen-2026-12-06.md` (its §10 preflight
@@ -19,7 +19,7 @@ not a text change). Nothing public, nothing sent.
 - Python 3.12.3 (system and venv)
 - Official Python MCP SDK: **mcp 1.30.0** (pydantic 2.14.4),
   installed per preflight P-1 into a project venv
-  (`~/workspace/accl-mcp-01/.venv`) because the system Python
+  (a `.venv` in the build directory) because the system Python
   is externally managed (PEP 668) and refused a system-wide
   install. Note, recorded honestly: an unpinned
   `pip install mcp` first resolved mcp 2.3.0, whose SDK API
@@ -27,8 +27,9 @@ not a text change). Nothing public, nothing sent.
   The SDK is used ONLY for the stock client and the
   reference server (P-1). The proxy and verifier run on
   `/usr/bin/python3`, standard library only (P-2).
-- Build home: `~/workspace/accl-mcp-01/` (fresh, P-3 — no
-  /tmp preflight probe files reused).
+- Build home: a fresh working directory (P-3 — no
+  /tmp preflight probe files reused); its contents are the
+  `accl-mcp/01-milestone/` folder of this repository.
 
 ## What was built (§7, nothing beyond it)
 
@@ -159,10 +160,11 @@ made anywhere in this record.
 
 ## Deliverables
 
-- Code + tamper tests: `~/workspace/accl-mcp-01/` (`src/`,
-  `run_milestone.py`, `tests/test_tampers.py`, README with
+- Code + tamper tests: `accl-mcp/01-milestone/` in this
+  repository (`src/`, `run_milestone.py`,
+  `tests/test_tampers.py`, README with
   stranger-runnable instructions)
-- Evidence: `~/workspace/accl-mcp-01/evidence/` (client
+- Evidence: `accl-mcp/01-milestone/evidence/` (client
   direct/proxied results, receipt log, traffic record,
   verification report, milestone summary, tamper results)
 - This run record; frozen spec §10 checklist updated

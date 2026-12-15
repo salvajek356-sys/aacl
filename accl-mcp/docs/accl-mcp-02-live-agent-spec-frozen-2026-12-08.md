@@ -1,7 +1,7 @@
 # ACCL-MCP-02 — Live-Agent Receipts: Spec (FROZEN 2026-12-08)
 
-Tony's go: 2026-12-08 20:21 CST ("proceed with the bounded next
-step"), on the proposal as stated: GPT-OSS as the agent, one real
+Authorised: 2026-12-08 20:21 CST, on the proposal as
+stated: GPT-OSS as the agent, one real
 MCP server behind the ACCL-MCP-01 proxy, one task battery, judged
 against the milestone's bars and the six tamper classes, bars
 specced first. This spec is frozen as written; any change after
@@ -24,7 +24,7 @@ This step replaces both scripted parts with live ones:
   read-only tools are offered to the model: `git_log`,
   `git_status`, `git_diff`, `git_show`.
 - **Repository under investigation:** a fresh clone of the
-  public repo `salvajek356-sys/aacl` (public by Tony's decision,
+  public repo `salvajek356-sys/aacl` (made public
   2026-11-16). Two clones at identical HEAD: `repo-live` (the
   agent's server works here) and `repo-pristine` (only the
   verifier touches this one). HEAD recorded in the run record.
@@ -116,7 +116,7 @@ HTTP transport; tools other than the four offered; write
 tools; a second model or server; anything public. The
 commercial pack is untouched by this step.
 
-## Amendment 1 (2026-12-08, Tony's go 20:48 CST)
+## Amendment 1 (2026-12-08, authorised 20:48 CST)
 
 Run 1 (same day) returned VOID: 6 forwarded calls against the
 §3 floor of 12, with all five bars passing on those 6 calls

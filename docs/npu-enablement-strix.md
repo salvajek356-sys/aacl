@@ -29,7 +29,8 @@ that line changed.
 - Compiler: IRON / MLIR-AIE v1.4.5 (source at commit 86ca39d3;
   wheel SHA-256 6a6e5c3a…) with the pinned Peano compiler
   (llvm-aie 22.0.0.2026102001+4f5df13d), installed in the isolated
-  venv ~/accl-iron-research/ironenv. Compiler startup 6/6,
+  venv `accl-iron-research/ironenv` in the home directory.
+  Compiler startup 6/6,
   runtime initialization PASS, and a clean-room verification
   (session 6.7A) with explicit install directories: PASS.
 - Python access: pyxrt imports in the system python, and inside
@@ -95,7 +96,8 @@ XRT/device layer, at device acquisition, before any compilation
 or execution. Under the interpretation fixed in advance, that
 supports dependence on the NPU runtime; it is not, by itself,
 proof of physical execution, and the record does not claim it
-as such. Remaining before any ACCL integration (Tony's gate):
+as such. Remaining before any ACCL integration (a standing
+gate):
 the scale sweep (6.7D) and the controlled-input independent
 comparison (6.7E).
 
@@ -153,5 +155,5 @@ correctness (6.7E), and hashed, reproducible artifacts
 throughout. The boundary that remains is unchanged and is the
 point of the gate: no ACCL code has touched the NPU. An
 isolated backend prototype exposing only validated operations
-(Tony's 6.7F) is now the next decision, not a fact recorded
+(item 6.7F) is now the next decision, not a fact recorded
 here.

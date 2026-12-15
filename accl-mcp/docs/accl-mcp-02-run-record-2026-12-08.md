@@ -1,10 +1,10 @@
 # ACCL-MCP-02 — Run Record (2026-12-08)
 
 Spec: `accl-mcp-02-live-agent-spec-frozen-2026-12-08.md`
-(Tony's go 2026-12-08 20:21 CST). Run on the Strix Halo,
+(authorised 2026-12-08 20:21 CST). Run on the Strix Halo,
 window `mcp02` of tmux session `Muse`. Code and evidence:
-Strix `~/accl-mcp-02/` (evidence in `evidence-live/`); a copy
-of the code also sits at `~/workspace/accl-mcp-02/` on the VM.
+`accl-mcp/02-live-agent/` in this repository (evidence in
+its `evidence/` folder).
 
 ## Verdict: VOID — insufficient evidence (traffic floor)
 
@@ -50,11 +50,11 @@ inherently require multiple calls (show each of the last 5
 commits individually; per-file histories for three named
 files; a diff between two named commits), targeting ≥18
 forwarded calls, then a fresh run judged under the same
-frozen bars. Awaits Tony's go.
+frozen bars. Awaits authorisation.
 
 ---
 
-## Amendment 1 run (Tony's go 2026-12-08 20:48 CST)
+## Amendment 1 run (authorised 2026-12-08 20:48 CST)
 
 Amendment 1 was written into the spec (battery only; bars,
 floor, kill rules unchanged) and the amended battery ran the

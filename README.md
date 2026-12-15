@@ -5,6 +5,27 @@ runtime inspects what the machine can actually do, generates candidate plans,
 removes the infeasible and the forbidden, scores what remains explainably,
 executes, and records telemetry for every run.
 
+## Start here: the execution receipts
+
+*Signpost added 2026-12-15. Nothing below was changed.*
+
+Most readers arriving here are looking for the receipts — ACCL's defining
+work, and the part of this repository that is cited publicly:
+
+- **Execution Receipts (Phase 7)** — [`phase7/`](phase7/): a strict execution
+  contract, an artifact-bound receipt, and an independent verifier that
+  recomputes the result with its own arithmetic and reports contract binding,
+  computation, artifact integrity, and execution provenance as separate
+  findings. Specification:
+  [`docs/execution-receipt-spec-v0.1.md`](docs/execution-receipt-spec-v0.1.md).
+  Run it: `cd phase7 && bash run_demo.sh`.
+- **MCP tool-call receipts** — [`accl-mcp/`](accl-mcp/): receipts for agent
+  tool calls at the MCP layer, including the live-agent and write-tool runs,
+  with replay checks.
+
+The compatibility runtime described below is the body these grew out of; the
+receipts package is self-contained and can be read and run on its own.
+
 **New here?** Read [the reader's guide](docs/guide.md) first — what this is,
 why it exists, and where it honestly stands, in plain language.
 

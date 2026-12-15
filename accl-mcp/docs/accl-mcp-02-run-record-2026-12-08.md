@@ -2,7 +2,7 @@
 
 Spec: `accl-mcp-02-live-agent-spec-frozen-2026-12-08.md`
 (authorised 2026-12-08 20:21 CST). Run on the Strix Halo,
-window `mcp02` of tmux session `Muse`. Code and evidence:
+window `mcp02` of the agent's tmux session. Code and evidence:
 `accl-mcp/02-live-agent/` in this repository (evidence in
 its `evidence/` folder).
 

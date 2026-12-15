@@ -2,7 +2,7 @@
 
 Spec: `accl-mcp-03-write-tools-spec-frozen-2026-12-08.md`
 (authorised 2026-12-08 21:01 CST). Run on the Strix Halo,
-tmux `Muse` window `mcp03`. Code/evidence:
+the agent's tmux window `mcp03`. Code/evidence:
 `accl-mcp/03-write-tools/` in this repository (evidence in
 its `evidence/` folder).
 

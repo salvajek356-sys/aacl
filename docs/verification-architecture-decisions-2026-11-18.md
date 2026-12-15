@@ -3,8 +3,8 @@
 Decided by Tony, 2026-11-18. These decisions govern the final
 verifier revision and the candidate for external reproduction.
 They resolve the three design questions raised in review of
-the Phase 7.1 / 7.2 implementations (Muse's VM workspace and
-the externally built Strix packages).
+the Phase 7.1 / 7.2 implementations (the agent's VM workspace
+and the externally built Strix packages).
 
 ## Decision 1 — Independent computation
 
@@ -43,7 +43,7 @@ defines one unambiguous mathematical result for every
 permitted input. Modular arithmetic, if ever wanted, gets a
 separate operation with explicit wrapping semantics; the
 meaning of the existing operation is not changed silently.
-(This reverses the wrap semantics in Muse's VM
+(This reverses the wrap semantics in the agent's VM
 implementation.)
 
 ## Decision 3 — Verdicts are decoupled; acceptance is fail-closed

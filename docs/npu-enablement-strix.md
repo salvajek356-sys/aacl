@@ -103,7 +103,7 @@ comparison (6.7E).
 
 ## Addendum (2026-11-18, sessions 6.7D and 6.7E) — scale, controlled inputs, gate closed
 
-These two sessions were run by Muse over SSH, at Tony's
+These two sessions were run by the agent over SSH, at Tony's
 direction, under a narrow passwordless rule he granted for the
 purpose (prlimit with exactly the 256 MiB memlock value used
 throughout this track, wrapping runuser to his own account;
